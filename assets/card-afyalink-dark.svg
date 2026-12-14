@@ -1,0 +1,35 @@
+<svg width="420" height="206" viewBox="0 0 420 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="card-afyalink-dark-title card-afyalink-dark-desc">
+  <title id="card-afyalink-dark-title">AfyaLink Verification</title>
+  <desc id="card-afyalink-dark-desc">Credential verification, private document custody, and subscription-gated facility staffing workflows.</desc>
+
+  <!-- Flat Card Container -->
+  <rect x="0.5" y="0.5" width="419" height="205" rx="10" fill="#11161f" stroke="#263040" stroke-width="1"/>
+
+  <!-- Top Row: 2D Vector Icon + Category + Status Pill -->
+  <rect x="22" y="20" width="28" height="28" rx="6" fill="#13263a" stroke="#234e70" stroke-width="1"/>
+  <path d="M36 26.5 L42.5 29 V34.2 C42.5 38.2 39.8 40.9 36 42.2 C32.2 40.9 29.5 38.2 29.5 34.2 V29 Z" stroke="#38bdf8" stroke-width="1.5" stroke-linejoin="round"/><path d="M33.5 34.3 L35.3 36.1 L38.8 32.5" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="38" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.4">TRUST INFRASTRUCTURE</text>
+  <rect x="310" y="23" width="88" height="22" rx="5" fill="#1b2332" stroke="#2e3b4e" stroke-width="1"/>
+  <text x="354.0" y="38" text-anchor="middle" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">PUBLIC REPO</text>
+
+  <!-- Project Title & Arrow Indicator -->
+  <text x="22" y="80" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.3">AfyaLink Verification</text>
+  <path d="M387 75 L395 67 M395 67 H388.5 M395 67 V73.5" stroke="#8594a8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 2-Line Concise Impact Description -->
+  <text x="22" y="108" fill="#a6b3c6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Credential verification, private document custody, and</text>
+  <text x="22" y="128" fill="#a6b3c6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">subscription-gated facility staffing workflows.</text>
+
+  <!-- Subtle Structural Hairline -->
+  <line x1="22" y1="148" x2="398" y2="148" stroke="#232d3d" stroke-width="1"/>
+
+  <!-- Verified Tech Stack Pills -->
+  <rect x="22" y="162" width="100" height="23" rx="5" fill="#1b2332" stroke="#2e3b4e" stroke-width="1"/>
+  <text x="72.0" y="177.5" text-anchor="middle" fill="#c2cde0" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">PHP / Laravel</text>
+  <rect x="128" y="162" width="81" height="23" rx="5" fill="#1b2332" stroke="#2e3b4e" stroke-width="1"/>
+  <text x="168.5" y="177.5" text-anchor="middle" fill="#c2cde0" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">TypeScript</text>
+  <rect x="215" y="162" width="81" height="23" rx="5" fill="#1b2332" stroke="#2e3b4e" stroke-width="1"/>
+  <text x="255.5" y="177.5" text-anchor="middle" fill="#c2cde0" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">PostgreSQL</text>
+  <rect x="302" y="162" width="55" height="23" rx="5" fill="#1b2332" stroke="#2e3b4e" stroke-width="1"/>
+  <text x="329.5" y="177.5" text-anchor="middle" fill="#c2cde0" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500">Docker</text>
+</svg>

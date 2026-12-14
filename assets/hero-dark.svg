@@ -1,0 +1,101 @@
+<svg width="880" height="252" viewBox="0 0 880 252" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
+  <title id="hero-dark-title">Vincent Owino — Full-Stack Software Engineer &amp; Systems Builder</title>
+  <desc id="hero-dark-desc">Founder and software engineer at Invinceible Core Software Co. in Nairobi, Kenya, building healthcare platforms, offline-first desktop applications, and Linux tooling.</desc>
+  <defs>
+    <pattern id="hero-dark-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#1c2534" stroke-width="1"/>
+    </pattern>
+    <clipPath id="hero-dark-panel-clip">
+      <rect x="566" y="24" width="290" height="204" rx="8"/>
+    </clipPath>
+    <style><![CDATA[
+      .hero-dark-pulse {
+        animation: hero-dark-blink 2.8s ease-in-out infinite;
+      }
+      @keyframes hero-dark-blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-dark-pulse { animation: none; opacity: 1; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Outer Flat Card Surface -->
+  <rect x="0.5" y="0.5" width="879" height="251" rx="12" fill="#11161f" stroke="#263040" stroke-width="1"/>
+
+  <!-- Top Status & Location Bar -->
+  <rect x="32" y="24" width="222" height="24" rx="5" fill="#112925" stroke="#1c4d41" stroke-width="1"/>
+  <circle class="hero-dark-pulse" cx="45" cy="36" r="3.5" fill="#34d399"/>
+  <text x="56" y="40" fill="#34d399" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.2">INVINCEIBLE CORE SOFTWARE CO.</text>
+  <text x="268" y="40" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">// KAREN, NAIROBI · KE</text>
+
+  <!-- Primary Identity & Positioning -->
+  <rect x="32" y="68" width="3" height="58" rx="1.5" fill="#38bdf8"/>
+  <text x="48" y="96" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">Vincent Owino</text>
+  <text x="48" y="123" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Full-Stack Software Engineer · Systems &amp; Linux Tooling</text>
+
+  <!-- Concise Architectural Summary -->
+  <text x="32" y="156" fill="#a6b3c6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Building clinical operations software, credential trust infrastructure,</text>
+  <text x="32" y="177" fill="#a6b3c6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">and offline-first desktop platforms for high-reliability workflows.</text>
+
+  <!-- Capability Domain Pills -->
+    <rect x="32" y="202" width="202" height="24" rx="5" fill="#1b2332" stroke="#2e3b4e" stroke-width="1"/>
+    <text x="133.0" y="218" text-anchor="middle" fill="#c2cde0" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">Healthcare &amp; FinTech Systems</text>
+    <rect x="242" y="202" width="156" height="24" rx="5" fill="#1b2332" stroke="#2e3b4e" stroke-width="1"/>
+    <text x="320.0" y="218" text-anchor="middle" fill="#c2cde0" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">Offline-First Desktop</text>
+    <rect x="406" y="202" width="144" height="24" rx="5" fill="#1b2332" stroke="#2e3b4e" stroke-width="1"/>
+    <text x="478.0" y="218" text-anchor="middle" fill="#c2cde0" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">Arch Linux &amp; Docker</text>
+
+  <!-- Right 2D Architectural Telemetry Panel -->
+  <g clip-path="url(#hero-dark-panel-clip)">
+    <rect x="566" y="24" width="290" height="204" fill="#161d29"/>
+    <rect x="566" y="24" width="290" height="204" fill="url(#hero-dark-grid)" opacity="0.65"/>
+    <rect x="566" y="24" width="290" height="30" fill="#1a2230"/>
+    <line x1="566" y1="54" x2="856" y2="54" stroke="#2a3547" stroke-width="1"/>
+  </g>
+  <rect x="566" y="24" width="290" height="204" rx="8" fill="none" stroke="#2a3547" stroke-width="1"/>
+
+  <!-- Panel Header -->
+  <text x="582" y="43" fill="#38bdf8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700">&gt;_</text>
+  <text x="602" y="43" fill="#a6b3c6" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">system.manifest</text>
+  <rect x="784" y="31" width="56" height="16" rx="3" fill="#11161f" stroke="#2e3b4e" stroke-width="1"/>
+  <text x="812" y="42.5" text-anchor="middle" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600">ACTIVE</text>
+
+  <!-- Panel Key-Value Spec Readout -->
+    <text x="582" y="80" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">handle</text>
+    <text x="646" y="80" fill="#f0f6fc" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">@Owinovative</text>
+    <text x="582" y="101" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">system</text>
+    <text x="646" y="101" fill="#f0f6fc" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">Arch Linux · x86_64</text>
+    <text x="582" y="122" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">ventures</text>
+    <text x="646" y="122" fill="#f0f6fc" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">Invinceible Core · AfyaLink</text>
+    <text x="582" y="143" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">stack</text>
+    <text x="646" y="143" fill="#f0f6fc" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">TS · Python · PHP · SQL</text>
+
+  <!-- Panel Bottom 2D Pipeline Schematic -->
+  <line x1="582" y1="162" x2="840" y2="162" stroke="#2a3547" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Node 1: Client / Desktop -->
+  <rect x="582" y="176" width="72" height="34" rx="5" fill="#11161f" stroke="#2e3b4e" stroke-width="1"/>
+  <text x="618" y="191" text-anchor="middle" fill="#f0f6fc" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600">CLIENT</text>
+  <text x="618" y="203" text-anchor="middle" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="8.5">Web / App</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="654" y1="193" x2="674" y2="193" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 670 189.5 L 675 193 L 670 196.5" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 2: Core API -->
+  <rect x="676" y="176" width="72" height="34" rx="5" fill="#13263a" stroke="#234e70" stroke-width="1"/>
+  <text x="712" y="191" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700">CORE API</text>
+  <text x="712" y="203" text-anchor="middle" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="8.5">Services</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="748" y1="193" x2="768" y2="193" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 764 189.5 L 769 193 L 764 196.5" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 3: Ledger DB -->
+  <rect x="770" y="176" width="70" height="34" rx="5" fill="#11161f" stroke="#2e3b4e" stroke-width="1"/>
+  <text x="805" y="191" text-anchor="middle" fill="#f0f6fc" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600">DATA</text>
+  <text x="805" y="203" text-anchor="middle" fill="#8594a8" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Noto Sans Mono', Menlo, Consolas, monospace" font-size="8.5">SQL / Ops</text>
+</svg>
